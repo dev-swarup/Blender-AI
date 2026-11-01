@@ -2,6 +2,7 @@
 
 [![CI](https://github.com/dev-swarup/Blender-AI/actions/workflows/ci.yml/badge.svg)](https://github.com/dev-swarup/Blender-AI/actions/workflows/ci.yml)
 [![License: GPL v3+](https://img.shields.io/badge/license-GPL--3.0--or--later-blue.svg)](LICENSE)
+[![M8ven Verified](https://m8ven.ai/badge/mcp/dev-swarup-blender-ai-1iy3if?variant=verified&v=27f1aa8cf826f41c4d3b7ccb110d9d7d)](https://m8ven.ai/mcp/dev-swarup-blender-ai-1iy3if?s=readme)
 
 A prompt bar for Blender's 3D Viewport. Describe a result and specialist AI agents build it with typed
 tools: models, materials and PBR textures, rigs, animation, physics, lighting and cameras. It works with
